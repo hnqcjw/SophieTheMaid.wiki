@@ -5,6 +5,13 @@ SophieTheMaid is a chatbot written in Bash, and was first published in July 2025
 ## History
 Development began in July 12, 2025, although the first version (sophie.sh V0.1) was released 2 days later.
 
+#### Timeline
+| Event | Date |
+|-|-|
+| Began Development | July 12, 2025 |
+|-|-|
+| sophie.sh V0.1 | July 14, 2025 |
 
+``
 ## Sources
 <a href="https://github.com/hnqcjw/SophieTheMaid">SophieTheMaid Official GitHub Repo by hnqcjw</a>
