@@ -5,7 +5,7 @@
 - Opening and closing files, folders and apps
 - Deleting files and folders
 - Installing with sudo apt-get
-- Showing Disk and Memory
+- Showing Disk and Memory Space, and pwd / Working directory
 
 ### Non-practical
 
@@ -16,3 +16,5 @@
 ### Easter Eggs
 - Showing face when asked "can you show me your face"
 - Showing source code when asked "how were you made"
+
+And more to be added!
