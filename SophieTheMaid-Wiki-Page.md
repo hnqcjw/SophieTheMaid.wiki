@@ -13,3 +13,6 @@ Development began in July 12, 2025, although the first version (sophie.sh V0.1) 
 
 ## Sources
 <a href="https://github.com/hnqcjw/SophieTheMaid">SophieTheMaid Official GitHub Repo by hnqcjw</a>
+
+## More
+<a href="https://github.com/hnqcjw/SophieTheMaid/wiki/FEATURES">Features</a>
