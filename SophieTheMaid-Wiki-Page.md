@@ -9,7 +9,6 @@ Development began in July 12, 2025, although the first version (sophie.sh V0.1) 
 | Event | Date |
 |-|-|
 | Began Development | July 12, 2025 |
-|-|-|
 | sophie.sh V0.1 | July 14, 2025 |
 
 ## Sources
