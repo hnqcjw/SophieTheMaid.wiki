@@ -6,6 +6,7 @@
 - Deleting files and folders
 - Installing with sudo apt-get
 - Showing Disk and Memory Space, and pwd / Working directory
+- Modify sophie.sh directly using nano text editor when asked anything that includes the word "modify"
 
 ### Non-practical
 
