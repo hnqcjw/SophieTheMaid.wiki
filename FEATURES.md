@@ -2,7 +2,7 @@
 
 ### Practical
 
-- Opening and closing files, folders and apps
+- Opening and closing files and folders
 - Deleting files and folders
 - Installing with sudo apt-get
 - Showing Disk and Memory Space, and pwd / Working directory
